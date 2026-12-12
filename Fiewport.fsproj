@@ -38,7 +38,7 @@
     <ItemGroup>
       <PackageReference Include="EluciusFTW.SpectreCoff" Version="0.54.7" />
       <PackageReference Include="Fauli" Version="2026.8.16" />
-      <PackageReference Include="MessagePack" Version="3.1.8" />
+      <PackageReference Include="MessagePack" Version="3.1.12" />
       <PackageReference Include="MessagePack.FSharpExtensions" Version="4.0.0" />
       <PackageReference Update="FSharp.Core" Version="9.0.201" />
     </ItemGroup>
